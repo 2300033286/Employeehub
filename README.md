@@ -1,12 +1,49 @@
-# Employeehub
-
-## EmployeeHub – Employee Management System
+# EmployeeHub – Employee Management System
 
 EmployeeHub is a MERN-stack employee management application designed to help administrators efficiently manage employee records and organizational departments.
 
 The application provides a centralized dashboard for monitoring employee statistics, managing employee information, organizing departments, and searching or filtering employee records.
 
 It combines a React-based frontend with a Node.js and Express backend, using MongoDB for persistent data storage and JWT-based authentication to protect administrative operations.
+
+## Application Screenshots
+
+### 1. Administrator Authentication
+
+![Administrator Signup](screenshots/signup.png)
+
+### 2. Dashboard
+
+The dashboard provides an overview of employee statistics and department information.
+
+![Dashboard Overview](screenshots/dashboard1.png)
+
+![Dashboard Statistics](screenshots/dashboard2.png)
+
+### 3. Employee Management
+
+Administrators can add, view, search, filter, update, and delete employee records.
+
+**Employee Entry Form**
+
+![Employee Entry](screenshots/employee_entry.png)
+
+**Employee List**
+
+![Employees List](screenshots/employees_list.png)
+
+### 4. Department Management
+
+Administrators can view and manage organizational departments.
+
+![Departments List](screenshots/departments_list.png)
+
+## Project Demo
+
+Watch the EmployeeHub application demonstration:
+
+[**▶ Watch EmployeeHub Demo**](https://drive.google.com/file/d/1Go9rU8t5lPwIlD8qZf66Rc9vuISz6WRW/view?usp=sharing)
+
 
 ## Features
 
@@ -23,7 +60,6 @@ It combines a React-based frontend with a Node.js and Express backend, using Mon
 ## Technology Stack
 
 ### Frontend
-
 - React.js
 - Vite
 - JavaScript
@@ -31,7 +67,6 @@ It combines a React-based frontend with a Node.js and Express backend, using Mon
 - CSS
 
 ### Backend
-
 - Node.js
 - Express.js
 - MongoDB
@@ -40,7 +75,6 @@ It combines a React-based frontend with a Node.js and Express backend, using Mon
 - bcryptjs
 
 ### Development Tools
-
 - Visual Studio Code
 - npm
 - Git and GitHub
@@ -59,7 +93,6 @@ EmployeeHub follows a client-server architecture consisting of a React frontend,
                  REACT FRONTEND
                    (React + Vite)
                         |
-                        |
                    AXIOS REQUESTS
                         |
                         v
@@ -69,7 +102,6 @@ EmployeeHub follows a client-server architecture consisting of a React frontend,
              |          |          |
              v          v          v
            Routes   Middleware   Controllers
-             |          |          |
              |          |          |
              -----------------------
                         |
@@ -94,8 +126,14 @@ EmployeeHub follows a client-server architecture consisting of a React frontend,
 EmployeeHub/
 │
 ├── backend/                    # Express backend
-│
 ├── frontend/                   # React frontend
+├── screenshots/                # Application screenshots
+│   ├── dashboard1.png
+│   ├── dashboard2.png
+│   ├── departments_list.png
+│   ├── employee_entry.png
+│   ├── employees_list.png
+│   └── signup.png
 │
 ├── .gitignore
 ├── code0-log.md
